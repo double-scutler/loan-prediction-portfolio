@@ -1,0 +1,8 @@
+# Ignore le dossier de données
+data/
+
+# Ignore les fichiers CSV (au cas où ils traînent ailleurs)
+*.csv
+
+# Ignore les fichiers temporaires de notebooks
+.ipynb_checkpoints/
